@@ -1,26 +1,24 @@
 <div align="center">
-  
-## Howdy 👋, my name is Josh, thank you for checking out my GitHub!<br>
 
-</div>
+## Howdy, my name is Josh, thanks for stopping by!
 
-
-<div align="center">
-  I am a Data Scientist with a Data Engineering and Program Management background. <br>I spent 5 years in the Army as a 68W (Combat Medic).<br>Over the last few years I've been building production systems and MLOps-focused pipelines aimed at solving real problems within my current role. In 2025, I created the <a href="https://github.com/gsu-ds">Georgia State University - Data Science (GSU-DS) Organization</a> to showcase senior projects, and have since handed off primary control to Dr. Kiril Kuzmin to support future students.
-</div>
-<br>
-<div align="center">
-<em><a href="https://joshuapina.github.io">My Wikipedia portfolio</a> is probably the best place to find out more about me,
-but <a href="https://www.linkedin.com/in/joshuadpina">LinkedIn</a> is a close runner-up.<br><br></em>
-</div>
-
-
-##### My most recent projects include:
-- Designing and shipping and end-to-end ETL platform, integrating messy multi-source data into clean backends, and delivering analytics products that non-technical stakeholders can actually use.
-- Engineering a music recommendation system backed by the Gemini API that provides real-time reasoning behind every recommendation rather than treating it as a black box.   [Repo + Demo](https://github.com/JoshuaPina/applied-ai-system-project)
-- Leading a student Data Science team in the end-to-end production of a containerized app that utilizes ML to predict burglary-related hotspots in Metro Atlanta to encourage students to make safer decisions. [Repo + App](https://github.com/gsu-ds/campus-burglary-risk-prediction)
-- Developing a full-stack application aimed at making studying easier for neurodivergent students. [Repo + App](https://github.com/JoshuaPina/living_library)
+Data Scientist. Former Data Engineer, Program Manager, and Combat Medic (68W).<br>
+Building production systems and MLOps pipelines that solve the real problems I run into at work. <br>
+Founded the <a href="https://github.com/gsu-ds">GSU Data Science Org</a> in 2025
+to house senior capstone projects. Transferred to Dr. Kiril Kuzmin to support future students.<br><br>
+<a href="https://joshuapina.github.io">Portfolio</a> &nbsp;|&nbsp;
+<a href="https://www.linkedin.com/in/joshuadpina">LinkedIn</a>
 <br><br>
+**Summer 2026** - AI Tech Fellow @ CodePath<br>
+**Fall 2026** - M.S. Analytics @ Georgia Tech<br><br>
+
+
+
+
+
+
+
+</div>
 
 <div align="center">
 <table>
@@ -28,18 +26,18 @@ but <a href="https://www.linkedin.com/in/joshuadpina">LinkedIn</a> is a close ru
     <td>
 
 ```python
-Joshua_D_Piña = {
-                "class":      "Polymath",
-                "clearance":  "Active Secret",
-                "expertise":  "Data Science",
-            
-                "background": "Program Management",
-                "current_op": "Operation Nimbus",
-                "military":   "U.S. Army Combat Medic Veteran",
-            
-                "education":  "B.S. Data Science, GSU (2025)",
-                "future":     "M.S. Analytics, Georgia Tech (2027)",
-                "alumni":     ["CodePath", "ColorStack", "FourBlock"],
+Joshua_D_Pina = {
+    "class":      "Polymath",
+    "clearance":  "Active Secret",
+    "expertise":  "Data Science",
+
+    "background": "Program Management",
+    "current_op": "Operation Nimbus",
+    "military":   "U.S. Army Combat Medic Veteran",
+
+    "education":  "B.S. Data Science, GSU (2025)",
+    "future":     "M.S. Analytics, Georgia Tech (2027)",
+    "alumni":     ["CodePath", "ColorStack", "FourBlock"],
 }
 ```
 
@@ -51,16 +49,27 @@ Joshua_D_Piña = {
 </table>
 </div>
 
-
-
+<div align="center">
+<em>Data Science is pretty cool. Ethical Data Science is cooler.<br>
+Check out some recent projects & my tech stack below.</em>
+</div>
 
 ---
 
+### Recent Projects
 
-<div align="center">
-<em>Data Science is pretty cool, Ethical Data Science is cooler.<br>
-Check out my Tech Stack below!</em>
-</div>
+- **Nimbus 2000** *(Private | Production)*
+  - End-to-end ETL platform integrating messy multi-source data into a clean relational backend, with analytics products that non-technical stakeholders can actually use.
+- **Music Recommendation System**
+  - Backed by the Gemini API, provides real-time reasoning behind every recommendation rather than treating it as a black box. <br>[Repo + Demo](https://github.com/JoshuaPina/applied-ai-system-project)
+- **Campus Burglary Risk Prediction**
+  - Led a student Data Science team in building a containerized app that uses ML to predict burglary hotspots in Metro Atlanta to help students make safer decisions. <br>[Repo + App](https://github.com/gsu-ds/campus-burglary-risk-prediction)
+- **Living Library**
+  - Full-stack application aimed at making studying easier for neurodivergent students. <br>[Repo + App](https://github.com/JoshuaPina/living_library)
+
+<br>
+
+---
 
 ## Tech Stack
 
@@ -68,47 +77,54 @@ Check out my Tech Stack below!</em>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### Data Analysis
+### Data Analysis & Visualization
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Polars](https://img.shields.io/badge/Polars-CD792C?style=for-the-badge&logo=polars&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-0099CC?style=for-the-badge&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-### Software & Web Dev
+### Data Science & Machine Learning
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Weights & Biases](https://img.shields.io/badge/Weights%20&%20Biases-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black)
+![Optuna](https://img.shields.io/badge/Optuna-4B8BBE?style=for-the-badge&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge&logoColor=white)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logoColor=black)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+
+### Tools & Infrastructure
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
+
+### Web
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
-
-### Data Science / Machine Learning
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-FFCC00?style=for-the-badge&logo=apachehadoop&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
-<br>
-#### Certs & Continuing Education
-
-- **CodePath:** Foundations of AI Engineering [Honors] | **Google:** AI Professional | **IBM:** Data Analyst  
- - **CompTIA:** Security+ (In-Progress) | CodePath: Applications of AI Engineering (Inaugural Course Begins June '26)
 
 ---
 
-## Development & Maintenance
+### Certs & Continuing Education
 
-This repository hosts the **GitHub Profile** for **Joshua Piña**.
-
-#### Contributing
-This is my personal profile, thus contributions are generally not expected. However, suggestions for improvements can be raised via issues if I have them enabled.
+- **CompTIA:** Security+ (In Progress)
+- **CodePath:** Applications of AI Engineering (Inaugural cohort, June 2026)
+- **CodePath:** Foundations of AI Engineering (Honors)
+- **Google:** AI Professional
+- **IBM:** Data Analyst
