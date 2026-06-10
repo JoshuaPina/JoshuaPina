@@ -123,8 +123,8 @@ Check out some recent projects & my tech stack below.</em>
 
 ### Certs & Continuing Education
 
-- **CompTIA:** Security+ (In Progress)
 - **CodePath:** Applications of AI Engineering (Inaugural cohort, June 2026)
+- - **CompTIA:** Security+
 - **CodePath:** Foundations of AI Engineering (Honors)
 - **Google:** AI Professional
 - **IBM:** Data Analyst
