@@ -5,7 +5,8 @@
 Data Scientist. Former Data Engineer, Program Manager, and Combat Medic (68W).<br>
 Building production systems and MLOps pipelines that solve the real problems I run into at work. <br>
 Founded the <a href="https://github.com/gsu-ds">GSU Data Science Org</a> in 2025
-to house senior capstone projects. Transferred to Dr. Kiril Kuzmin to support future students.<br><br>
+to house senior capstone projects. Transferred to Dr. Kiril Kuzmin to support future students.<br>
+Developed the <em>Nimbus2000 Attendee Pipeline</em> for PCI. Built to wrangle attendee-level data and training-level assets.<br><br>
 <a href="https://joshuapina.github.io">Portfolio</a> &nbsp;|&nbsp;
 <a href="https://www.linkedin.com/in/joshuadpina">LinkedIn</a>
 <br><br>
