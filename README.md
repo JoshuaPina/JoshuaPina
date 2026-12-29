@@ -6,7 +6,7 @@ Data Scientist. Former Data Engineer, Program Manager, and Combat Medic (68W).<b
 Building production systems and MLOps pipelines that solve the real problems I run into at work. <br>
 Founded the <a href="https://github.com/gsu-ds">GSU Data Science Org</a> in 2025
 to house senior capstone projects. Transferred to Dr. Kiril Kuzmin to support future students.<br>
-Developed the <em>Nimbus2000 Attendee Pipeline</em> for PCI. Built to wrangle attendee-level data and training-level assets.<br> I currently work for GDIT as a Cloud Data Analyst, Senior & attend Georgia Tech as a Master's student.<br>
+Developed the <em>Nimbus2000 Attendee Pipeline</em> for PCI. Built to wrangle attendee-level data and training-level assets.<br> I currently work for GDIT as a Cloud Data Analyst, Senior & attend Georgia Tech as a Master's student.<br><br>
 <a href="https://joshuapina.github.io">Portfolio</a> &nbsp;|&nbsp;
 <a href="https://www.linkedin.com/in/joshuadpina">LinkedIn</a>
 <br><br>
@@ -57,7 +57,9 @@ Check out some recent projects & my tech stack below.</em>
 
 ### Recent Projects
 
-- **Nimbus 2000** *(Private | Production)*
+- **G6/Chief Information Officer (CIO) Command Operating Picture** *(Private)*
+  - Utilized Palantir Foundry to engineer multiple live operating pictures for the USAREUR-AF CIO.
+- **Nimbus 2000** *(Private)*
   - End-to-end ETL platform integrating messy multi-source data into a clean relational backend, with analytics products that non-technical stakeholders can actually use.
 - **Music Recommendation System**
   - Backed by the Gemini API, provides real-time reasoning behind every recommendation rather than treating it as a black box. <br>[Repo + Demo](https://github.com/JoshuaPina/applied-ai-system-project)
