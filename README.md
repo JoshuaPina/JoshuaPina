@@ -72,6 +72,16 @@ Check out some recent projects & my tech stack below.</em>
 
 ---
 
+  
+| Certifications | Certificates |
+| :--- | :--- |
+| **CompTIA:** Security+ | **CodePath:** Foundations of AI Engineering (Honors) |
+| **Palantir:** Associate Data Engineer | **Google:** AI Professional |
+| **PeopleCert:** ITIL V5 | **IBM:** Data Analyst |
+ 
+ 
+---
+
 ## Tech Stack
 
 ### Languages & Databases
@@ -121,12 +131,3 @@ Check out some recent projects & my tech stack below.</em>
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 
 ---
-
-
-
-| Certifications | Certificates |
-| :--- | :--- |
-| **CompTIA:** Security+ | **CodePath:** Foundations of AI Engineering (Honors) |
-| **Palantir:** Associate Data Engineer | **Google:** AI Professional |
-| **PeopleCert:** ITIL V5 | **IBM:** Data Analyst |
-
