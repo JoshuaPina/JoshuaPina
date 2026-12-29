@@ -6,12 +6,10 @@ Data Scientist. Former Data Engineer, Program Manager, and Combat Medic (68W).<b
 Building production systems and MLOps pipelines that solve the real problems I run into at work. <br>
 Founded the <a href="https://github.com/gsu-ds">GSU Data Science Org</a> in 2025
 to house senior capstone projects. Transferred to Dr. Kiril Kuzmin to support future students.<br>
-Developed the <em>Nimbus2000 Attendee Pipeline</em> for PCI. Built to wrangle attendee-level data and training-level assets.<br><br>
+Developed the <em>Nimbus2000 Attendee Pipeline</em> for PCI. Built to wrangle attendee-level data and training-level assets.<br> I currently work for GDIT as a Cloud Data Analyst, Senior & attend Georgia Tech as a Master's student.<br>
 <a href="https://joshuapina.github.io">Portfolio</a> &nbsp;|&nbsp;
 <a href="https://www.linkedin.com/in/joshuadpina">LinkedIn</a>
 <br><br>
-**Work** - Senior Cloud Data Analyst @ GDIT<br>
-**School** - M.S. Analytics @ Georgia Tech (C/O 2028)<br><br>
 
 
 </div>
