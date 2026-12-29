@@ -10,13 +10,8 @@ Developed the <em>Nimbus2000 Attendee Pipeline</em> for PCI. Built to wrangle at
 <a href="https://joshuapina.github.io">Portfolio</a> &nbsp;|&nbsp;
 <a href="https://www.linkedin.com/in/joshuadpina">LinkedIn</a>
 <br><br>
-**Summer 2026** - AI Tech Fellow @ CodePath<br>
-**Fall 2026** - M.S. Analytics @ Georgia Tech<br><br>
-
-
-
-
-
+**Work** - Senior Cloud Data Analyst @ GDIT<br>
+**School** - M.S. Analytics @ Georgia Tech (C/O 2028)<br><br>
 
 
 </div>
@@ -28,17 +23,22 @@ Developed the <em>Nimbus2000 Attendee Pipeline</em> for PCI. Built to wrangle at
 
 ```python
 Joshua_D_Pina = {
-    "class":      "Polymath",
-    "clearance":  "Active Secret",
-    "expertise":  "Data Science",
 
-    "background": "Program Management",
-    "current_op": "Operation Nimbus",
-    "military":   "U.S. Army Combat Medic Veteran",
+    "class":        "Polymath",
+    "clearance":    "Active Secret",
+    "current_role": "Cloud Data Analyst, Sr.",
 
-    "education":  "B.S. Data Science, GSU (2025)",
-    "future":     "M.S. Analytics, Georgia Tech (2027)",
-    "alumni":     ["CodePath", "ColorStack", "FourBlock"],
+    "background":   "Data Science",
+    "current_op":   "Vault 713",
+    "military":     "U.S. Army Combat Medic Veteran",
+
+    "education":      "B.S. Data Science, GSU (2025)",
+    "current_school": "M.S. Analytics, Georgia Tech (2027)",
+    "alumni":        ["CodePath", "ColorStack", "FourBlock"],
+
+    "certification_1": "CompTIA: Security+",
+    "certification_2": "Palantir: Associate Data Engineer",
+    "certification_3": "PeopleCert: ITIL V5",
 }
 ```
 
@@ -122,10 +122,11 @@ Check out some recent projects & my tech stack below.</em>
 
 ---
 
-### Certs & Continuing Education
 
-- **CodePath:** Applications of AI Engineering (Inaugural cohort, June 2026)
-- - **CompTIA:** Security+
-- **CodePath:** Foundations of AI Engineering (Honors)
-- **Google:** AI Professional
-- **IBM:** Data Analyst
+
+| Certifications | Certificates |
+| :--- | :--- |
+| **CompTIA:** Security+ | **CodePath:** Foundations of AI Engineering (Honors) |
+| **Palantir:** Associate Data Engineer | **Google:** AI Professional |
+| **PeopleCert:** ITIL V5 | **IBM:** Data Analyst |
+
